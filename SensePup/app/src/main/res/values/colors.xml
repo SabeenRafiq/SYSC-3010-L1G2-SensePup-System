@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#FFA7A7</color>
+    <color name="red_warning">#FF3E3E</color>
+    <color name="green">#9AFD7D</color>
+    <color name="blue">#4887F8</color>
+    <color name="background">#E4F1FB</color>
+    <color name="primaryuser">#F6C1C1</color>
+    <color name="secondaryuser">#DBF6BF</color>
+    <color name="addcontacts">#F6BFF5</color>
+    <color name="red_help_requested">#D76A6A</color>
+    <color name="ok_green">#50C72E</color>
+    <color name="help">#FF1457</color>
+</resources>

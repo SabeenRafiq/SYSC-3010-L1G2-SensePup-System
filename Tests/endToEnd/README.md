@@ -1,0 +1,17 @@
+# List of End to End Tests
+
+Test 1: Tof to Master Pi (tests pushDistance, getToFData)
+Test 2: Cam to Master Pi (tests pushObstacle, getCameraData)
+Test 3: GUI/Phone to Feedback Node (tests sendHelp, getFeedbackData)
+Test 4: Master Pi to Haptics node (tests pushFeedbackData, getHapticsData)
+Test 5-9: GUI to Node (tests updateSystem)
+Test 5: GUI to Cam Node Start/Stop command (tests beginDetection/stopDetection)
+Test 6: GUI to ToF Node Start/Stop command (tests beginDetection/stopDetection)
+Test 7: GUI to Haptics Node Start/Stop command (tests startDatabaseListener/stopDatabaseListener)
+Test 8: GUI to Feedback Node (tests led/buzzer) Start/Stop command (tests startDatabaseListener/stopDatabaseListener)
+Test 9: GUI to Master Pi Start/Stop command /table cleared (tests startDatabaseListener/stopDatabaseListener/clearTables)
+Test 10: GUI/First Smartphone to GUI/Second Smartphone (tests sendHelp, notifyHelp)
+Test 11: CameraPi to GUI (tests requestStream, streamFrames)
+Test 12: GUI to Master Pi (tests pushContacts, startDatabaseListener)
+Test 13: GUI to Master Pi (tests sendHelp, startDatabaseListener)
+Test 14: GUI to Camera Streaming (tests start/stop)

@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "710107437659",
+    "firebase_url": "https://sensepupdatabase-default-rtdb.firebaseio.com",
+    "project_id": "sensepupdatabase",
+    "storage_bucket": "sensepupdatabase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:710107437659:android:4514f47fd4d5966179fd7e",
+        "android_client_info": {
+          "package_name": "com.example.sensepup"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "710107437659-n61l566scau73grqivud8gtu39c80ggc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8zCv0EAqQ47TfpYC4bCM890Jq5kldEZ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "710107437659-n61l566scau73grqivud8gtu39c80ggc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
